@@ -26,11 +26,3 @@ BienSoXe/
 
 Các notebook huấn luyện sau này đặt trong `ocr/` và `det/`, đánh số tiếp từ `04_…`.
 Notebook chạy được ở mọi thư mục con: thư mục gốc dự án được xác định bằng cách tìm `utils/lp_utils.py`.
-
-## Thứ tự chạy
-`ocr/01` → `ocr/02` → `ocr/03`, rồi `det/01` → `det/02` → `det/03`.
-Chỉ `02_clean` ghi dữ liệu ra đĩa, và chỉ khi đặt `WRITE_OUTPUT = True`.
-`det/02_clean` cần chạy **sau** `ocr/02_clean`. Lý do: hai dataset dùng chung ảnh gốc, nên `det/02_clean` ghép biển với `lp_ocr_dataset_vi_clean` để lấy chữ trên biển, rồi dùng chữ đó để gom các ảnh cùng xe vào cùng split. Nó cũng tạo danh sách ảnh cần loại khi đánh giá end-to-end (`archive_clean/reports/e2e_eval_exclude.csv`).
-
-## Môi trường
-Dùng kernel **Anaconda** (`D:\Anaconda3`), môi trường này đã có `opencv`, `numpy`, `pandas`, `matplotlib`, `pillow`, `ipykernel`.
