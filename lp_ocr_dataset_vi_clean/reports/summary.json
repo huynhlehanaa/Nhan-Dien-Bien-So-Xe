@@ -1,0 +1,53 @@
+{
+  "input_images": 6643,
+  "input_train": 5314,
+  "input_val": 1329,
+  "removed_by_reason": {
+    "illegible": 100,
+    "exact_duplicate": 89,
+    "no_plate": 88,
+    "too_small": 80,
+    "truncated": 13,
+    "label_mismatch": 5
+  },
+  "removed_total": 375,
+  "labels_fixed": 5,
+  "moved_between_splits": {
+    "train->val": 103,
+    "val->train": 33
+  },
+  "output_train": 4966,
+  "output_val": 1302,
+  "min_px2_per_char": 30.0,
+  "plates_shared_train_val_after": 0,
+  "charset": " 0123456789ABCDEFGHIJKLMNPQRSTUVXYZĐ",
+  "label_kinds": {
+    "civil": 5763,
+    "military": 452,
+    "old_moto": 53
+  },
+  "by_type": {
+    "train": {
+      "car": 456,
+      "mb": 473,
+      "type1": 787,
+      "type2": 775,
+      "type3": 639,
+      "type4": 698,
+      "type5": 340,
+      "type6": 64,
+      "type7": 734
+    },
+    "val": {
+      "car": 106,
+      "mb": 126,
+      "type1": 188,
+      "type2": 195,
+      "type3": 161,
+      "type4": 219,
+      "type5": 112,
+      "type6": 15,
+      "type7": 180
+    }
+  }
+}

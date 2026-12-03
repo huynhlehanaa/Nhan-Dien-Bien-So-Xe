@@ -1,0 +1,6 @@
+# Dataset phát hiện biển số (YOLO, 4 điểm góc theo thứ tự TL TR BR BL, toạ độ chuẩn hoá)
+path: .
+train: images/train
+val: images/val
+nc: 2
+names: ['BSD', 'BSV']   # BSD = biển dài 1 dòng, BSV = biển vuông 2 dòng

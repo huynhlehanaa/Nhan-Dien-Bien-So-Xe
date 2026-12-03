@@ -1,0 +1,376 @@
+﻿file,split,label,reason,detail
+imgs/train/type2_091.jpg,train,36N1 07213,illegible,
+imgs/train/type6_084.jpg,train,68B1 2566,illegible,
+imgs/train/type4_683.jpg,train,80A 02586,no_plate,
+imgs/train/type7_743.jpg,train,51G 24631,illegible,
+imgs/train/type3_042.jpg,train,29LA 3225,illegible,
+imgs/train/type4_376.jpg,train,80A 06031,too_small,"17x13, 27.6 px2/ký tự"
+imgs/train/type7_322.jpg,train,29H 93863,too_small,"18x12, 27.0 px2/ký tự"
+imgs/train/type4_327.jpg,train,33A 1023,too_small,"13x9, 16.7 px2/ký tự"
+imgs/train/type7_325.jpg,train,29B 31082,too_small,"12x11, 16.5 px2/ký tự"
+imgs/train/type4_597.jpg,train,24A 00779,too_small,"19x12, 28.5 px2/ký tự"
+imgs/train/car_530.jpg,train,89A 15530,exact_duplicate,trùng MD5 với imgs/train/car_421.jpg
+imgs/train/type7_043.jpg,train,36F 00289,illegible,
+imgs/train/type3_061.jpg,train,50TĐ 03010,exact_duplicate,trùng MD5 với imgs/train/type3_056.jpg
+imgs/train/type3_919.jpg,train,79LD 00291,too_small,"23x8, 20.4 px2/ký tự"
+imgs/train/type7_825.jpg,train,50G 02539,too_small,"20x10, 25.0 px2/ký tự"
+imgs/train/type3_246.jpg,train,43HC 00041,no_plate,
+imgs/train/car_554.jpg,train,30A 90546,exact_duplicate,trùng MD5 với imgs/train/car_389.jpg
+imgs/train/type3_259.jpg,train,43HC 00021,no_plate,
+imgs/train/type3_870.jpg,train,79LD 00256,exact_duplicate,trùng MD5 với imgs/train/type3_865.jpg
+imgs/train/type3_930.jpg,train,79HC 00032,exact_duplicate,trùng MD5 với imgs/train/type3_925.jpg
+imgs/train/type4_223.jpg,train,80A 23839,too_small,"29x8, 29.0 px2/ký tự"
+imgs/train/type3_274.jpg,train,43HC 00005,no_plate,
+imgs/train/car_150.jpg,train,71578,truncated,
+imgs/train/type2_695.jpg,train,60C2 04169,no_plate,
+imgs/train/type4_024.jpg,train,50A 02131,too_small,"15x10, 18.8 px2/ký tự"
+imgs/train/car_503.jpg,train,30F 54745,exact_duplicate,trùng MD5 với imgs/train/car_178.jpg
+imgs/train/type7_634.jpg,train,76A 11749,too_small,"19x12, 28.5 px2/ký tự"
+imgs/train/type1_474.jpg,train,51B 19230,illegible,
+imgs/train/type3_100.jpg,train,50LD 10259,illegible,
+imgs/train/type3_665.jpg,train,68HC 00067,no_plate,
+imgs/train/type7_046.jpg,train,29G 01659,too_small,"16x13, 26.0 px2/ký tự"
+imgs/train/type7_999.jpg,train,60C 50833,too_small,"17x14, 29.8 px2/ký tự"
+imgs/train/type7_033.jpg,train,34B 02933,no_plate,
+imgs/train/type4_526.jpg,train,31A 7133,no_plate,
+imgs/train/type3_062.jpg,train,50TĐ 03042,exact_duplicate,trùng MD5 với imgs/train/type3_057.jpg
+imgs/train/type3_931.jpg,train,79HC 00036,illegible,
+imgs/train/type7_590.jpg,train,29B 21270,too_small,"15x9, 16.9 px2/ký tự"
+imgs/train/car_345.jpg,train,99A 08929,exact_duplicate,trùng MD5 với imgs/train/car_253.jpg
+imgs/train/type2_657.jpg,train,60A1 00957,no_plate,
+imgs/train/type7_173.jpg,train,29F 00498,too_small,"19x10, 23.8 px2/ký tự"
+imgs/train/type3_095.jpg,train,50LD 10159,no_plate,
+imgs/train/type2_321.jpg,train,75AF 14431,illegible,
+imgs/train/type7_105.jpg,train,50H 00798,illegible,
+imgs/train/type4_500.jpg,train,71A 00670,too_small,"20x8, 20.0 px2/ký tự"
+imgs/train/type3_229.jpg,train,43HC 00066,no_plate,
+imgs/train/type7_838.jpg,train,51B 05690,illegible,
+imgs/train/type4_018.jpg,train,60A 00036,too_small,"21x10, 26.2 px2/ký tự"
+imgs/train/type3_834.jpg,train,78LD 0037,exact_duplicate,trùng MD5 với imgs/train/type3_829.jpg
+imgs/train/car_553.jpg,train,30G 31553,exact_duplicate,trùng MD5 với imgs/train/car_522.jpg
+imgs/train/type3_842.jpg,train,79LD 00281,illegible,
+imgs/train/type3_720.jpg,train,47MĐ1 48288,no_plate,
+imgs/train/type4_372.jpg,train,29A 02684,no_plate,
+imgs/train/type3_132.jpg,train,29LD 31360,exact_duplicate,trùng MD5 với imgs/train/type3_127.jpg
+imgs/train/type4_598.jpg,train,29M 00461,too_small,"18x13, 29.2 px2/ký tự"
+imgs/train/type4_352.jpg,train,80A 02477,illegible,
+imgs/train/type7_955.jpg,train,29E 00705,illegible,
+imgs/train/type7_725.jpg,train,51G 61341,illegible,
+imgs/train/type3_904.jpg,train,49HC 00010,exact_duplicate,trùng MD5 với imgs/train/type3_899.jpg
+imgs/train/type3_901.jpg,train,49HC 00001,exact_duplicate,trùng MD5 với imgs/train/type3_896.jpg
+imgs/train/type7_848.jpg,train,60F 00489,too_small,"12x7, 10.5 px2/ký tự"
+imgs/train/type7_929.jpg,train,29B 19722,no_plate,
+imgs/train/type7_823.jpg,train,51B 30722,too_small,"18x10, 22.5 px2/ký tự"
+imgs/train/type7_593.jpg,train,29B 19552,too_small,"16x12, 24.0 px2/ký tự"
+imgs/train/car_576.jpg,train,30E 57662,truncated,
+imgs/train/car_87.jpg,train,30G 51624,exact_duplicate,trùng MD5 với imgs/train/car_26.jpg
+imgs/train/type5_155.jpg,train,KP 5239,no_plate,
+imgs/train/type5_167.jpg,train,TM 2775,too_small,"14x10, 23.3 px2/ký tự"
+imgs/train/type4_330.jpg,train,80A 06231,too_small,"20x9, 22.5 px2/ký tự"
+imgs/train/type7_056.jpg,train,29B 50642,illegible,
+imgs/train/type7_919.jpg,train,50H 27443,illegible,
+imgs/train/type7_149.jpg,train,43B 04169,no_plate,
+imgs/train/car_460.jpg,train,30E 38721,exact_duplicate,trùng MD5 với imgs/train/car_295.jpg
+imgs/train/type7_827.jpg,train,72A 40690,too_small,"18x11, 24.8 px2/ký tự"
+imgs/train/type7_029.jpg,train,29B 40064,illegible,
+imgs/train/type3_692.jpg,train,50KT 00265,exact_duplicate,trùng MD5 với imgs/train/type3_687.jpg
+imgs/train/type3_934.jpg,train,79LA 0348,exact_duplicate,trùng MD5 với imgs/train/type3_929.jpg
+imgs/train/type3_232.jpg,train,43HC 00060,no_plate,
+imgs/train/type4_611.jpg,train,73A 00395,no_plate,
+imgs/train/type4_363.jpg,train,15A 00828,illegible,
+imgs/train/type7_958.jpg,train,29E 04289,illegible,
+imgs/train/type3_694.jpg,train,60MĐ1 01832,exact_duplicate,trùng MD5 với imgs/train/type3_689.jpg
+imgs/train/type5_428.jpg,train,KK 4904,illegible,
+imgs/train/type4_630.jpg,train,74A 00389,illegible,
+imgs/train/type7_539.jpg,train,60H 15215,illegible,
+imgs/train/type4_377.jpg,train,80A 12358,too_small,"21x9, 23.6 px2/ký tự"
+imgs/train/car_156.jpg,train,71578,truncated,
+imgs/train/type3_957.jpg,train,62LD 00692,illegible,
+imgs/train/type4_602.jpg,train,37A 00750,illegible,
+imgs/train/type4_501.jpg,train,50A 00621,too_small,"18x11, 24.8 px2/ký tự"
+imgs/train/type3_573.jpg,train,68HC 00007,no_plate,
+imgs/train/type7_596.jpg,train,29H 93555,too_small,"17x9, 19.1 px2/ký tự"
+imgs/train/type7_428.jpg,train,29H 35620,illegible,
+imgs/train/type3_714.jpg,train,60MĐ1 01284,exact_duplicate,trùng MD5 với imgs/train/type3_709.jpg
+imgs/train/type3_937.jpg,train,79SA 0217,no_plate,
+imgs/train/type3_300.jpg,train,72LD 00509,exact_duplicate,trùng MD5 với imgs/train/type3_295.jpg
+imgs/train/type7_069.jpg,train,60C 56481,too_small,"18x13, 29.2 px2/ký tự"
+imgs/train/type2_256.jpg,train,39F3 3811,illegible,
+imgs/train/type3_849.jpg,train,50LD 08189,too_small,"15x13, 21.7 px2/ký tự"
+imgs/train/type7_831.jpg,train,50H 37200,illegible,
+imgs/train/type3_414.jpg,train,29LD 05703,illegible,
+imgs/train/type2_865.jpg,train,33 244F8,label_mismatch,"Ảnh: 35-N.. 392.., nhãn: 33 244F8"
+imgs/train/type5_247.jpg,train,BH 5352,no_plate,
+imgs/train/type4_323.jpg,train,29A 02211,too_small,"19x8, 19.0 px2/ký tự"
+imgs/train/car_514.jpg,train,89A 10993,exact_duplicate,trùng MD5 với imgs/train/car_180.jpg
+imgs/train/type7_321.jpg,train,29H 93755,too_small,"17x11, 23.4 px2/ký tự"
+imgs/train/type3_101.jpg,train,50LD 00514,too_small,"17x9, 17.0 px2/ký tự"
+imgs/train/type3_133.jpg,train,50LD 12575,exact_duplicate,trùng MD5 với imgs/train/type3_128.jpg
+imgs/train/type1_509.jpg,train,49H 8393,illegible,
+imgs/train/type4_546.jpg,train,80A 03128,too_small,"20x9, 22.5 px2/ký tự"
+imgs/train/type2_172.jpg,train,13 346HZ,illegible,
+imgs/train/type1_510.jpg,train,57H 3022,no_plate,
+imgs/train/type3_651.jpg,train,68HC 00058,no_plate,
+imgs/train/type7_670.jpg,train,51H 61910,too_small,"19x11, 26.1 px2/ký tự"
+imgs/train/type4_545.jpg,train,80A 01719,too_small,"24x8, 24.0 px2/ký tự"
+imgs/train/type5_170.jpg,train,TM 2571,illegible,
+imgs/train/type2_848.jpg,train,60AA 25721,illegible,
+imgs/train/type2_874.jpg,train,61L8 6789,label_mismatch,"Ảnh mờ đọc 6739, nhãn 6789 - không chắc chắn"
+imgs/train/type5_306.jpg,train,AT 1638,too_small,"14x10, 23.3 px2/ký tự"
+imgs/train/car_532.jpg,train,89C 13497,exact_duplicate,trùng MD5 với imgs/train/car_157.jpg
+imgs/train/type7_904.jpg,train,50H 35314,no_plate,
+imgs/train/type4_541.jpg,train,80A 05839,illegible,
+imgs/train/type2_767.jpg,train,14 363FP,illegible,
+imgs/train/type1_960.jpg,train,60R 0501,truncated,
+imgs/train/type4_401.jpg,train,80A 06204,illegible,
+imgs/train/type4_540.jpg,train,80A 03018,illegible,
+imgs/train/type7_887.jpg,train,50H 26692,too_small,"13x8, 13.0 px2/ký tự"
+imgs/train/type3_228.jpg,train,43HC 00074,no_plate,
+imgs/train/mb_275.jpg,train,B5 37011,truncated,
+imgs/train/type2_164.jpg,train,33N2 7777,illegible,
+imgs/train/type3_831.jpg,train,79HC 00005,exact_duplicate,trùng MD5 với imgs/train/type3_826.jpg
+imgs/train/type4_632.jpg,train,38A 3838,illegible,
+imgs/train/type3_857.jpg,train,43LD 00133,too_small,"25x10, 27.8 px2/ký tự"
+imgs/train/type7_835.jpg,train,50E 00258,illegible,
+imgs/train/type3_272.jpg,train,43HC 00007,no_plate,
+imgs/train/type3_555.jpg,train,29MĐ2 71035,illegible,
+imgs/train/type5_398.jpg,train,CB 1023,truncated,
+imgs/train/type3_693.jpg,train,50LD 20112,exact_duplicate,trùng MD5 với imgs/train/type3_688.jpg
+imgs/train/type3_926.jpg,train,79HC 00036,illegible,
+imgs/train/type4_604.jpg,train,80A 04464,too_small,"18x10, 22.5 px2/ký tự"
+imgs/train/type7_177.jpg,train,30F 77722,illegible,
+imgs/train/car_342.jpg,train,30F 78286,exact_duplicate,trùng MD5 với imgs/train/car_2.jpg
+imgs/train/type4_607.jpg,train,36A 00754,illegible,
+imgs/train/type3_391.jpg,train,14HC 02776,too_small,"18x12, 24.0 px2/ký tự"
+imgs/train/type4_383.jpg,train,80B 5165,no_plate,
+imgs/train/type7_735.jpg,train,50E 06584,no_plate,
+imgs/train/type3_043.jpg,train,43LA 0945,no_plate,
+imgs/train/type4_353.jpg,train,80A 02921,too_small,"24x9, 27.0 px2/ký tự"
+imgs/train/type4_373.jpg,train,80A 23399,no_plate,
+imgs/train/type2_590.jpg,train,60 550EB,illegible,
+imgs/train/type3_011.jpg,train,60MĐ1 01623,illegible,
+imgs/train/type3_302.jpg,train,72TĐ 00310,exact_duplicate,trùng MD5 với imgs/train/type3_297.jpg
+imgs/train/type3_294.jpg,train,43LA 0997,no_plate,
+imgs/train/type2_624.jpg,train,43H5 1800,illegible,
+imgs/train/type3_713.jpg,train,60MĐ1 01805,exact_duplicate,trùng MD5 với imgs/train/type3_708.jpg
+imgs/train/type7_103.jpg,train,51D 66540,too_small,"16x13, 26.0 px2/ký tự"
+imgs/train/type3_031.jpg,train,71LA 0072,no_plate,
+imgs/train/type4_113.jpg,train,72M 00055,illegible,
+imgs/train/type4_483.jpg,train,60A 00201,no_plate,
+imgs/train/type3_288.jpg,train,29HC 00035,no_plate,
+imgs/train/type3_301.jpg,train,61LD 04262,exact_duplicate,trùng MD5 với imgs/train/type3_296.jpg
+imgs/train/type4_359.jpg,train,80A 06032,illegible,
+imgs/train/type7_849.jpg,train,51B 05687,illegible,
+imgs/train/type3_358.jpg,train,29LD 02934,illegible,
+imgs/train/type1_601.jpg,train,51D 34931,illegible,
+imgs/train/car_158.jpg,train,89A 07379,exact_duplicate,trùng MD5 với imgs/train/car_110.jpg
+imgs/train/type3_781.jpg,train,79LA 0292,no_plate,
+imgs/train/type4_543.jpg,train,80A 12799,too_small,"20x9, 22.5 px2/ký tự"
+imgs/train/type2_823.jpg,train,60 565AL,no_plate,
+imgs/train/type3_615.jpg,train,68HC 00034,no_plate,
+imgs/train/type3_040.jpg,train,50LA 4699,no_plate,
+imgs/train/type2_854.jpg,train,31 434U9,illegible,
+imgs/train/type4_400.jpg,train,80A 23699,truncated,
+imgs/train/type4_603.jpg,train,37A 01192,too_small,"18x12, 27.0 px2/ký tự"
+imgs/train/type7_882.jpg,train,50F 03384,too_small,"18x12, 27.0 px2/ký tự"
+imgs/train/type5_101.jpg,train,TH 7174,too_small,"17x9, 25.5 px2/ký tự"
+imgs/train/car_509.jpg,train,29V 1910,exact_duplicate,trùng MD5 với imgs/train/car_262.jpg
+imgs/train/type3_523.jpg,train,99LD 01590,exact_duplicate,trùng MD5 với imgs/train/type3_518.jpg
+imgs/train/type3_242.jpg,train,43HC 00048,no_plate,
+imgs/train/type3_416.jpg,train,18MĐ2 03459,illegible,
+imgs/train/type3_241.jpg,train,43HC 00051,no_plate,
+imgs/train/type3_861.jpg,train,50SA 0985,no_plate,
+imgs/train/type4_550.jpg,train,80A 16189,illegible,
+imgs/train/type3_686.jpg,train,60TĐ 00005,no_plate,
+imgs/train/type4_536.jpg,train,80A 05515,too_small,"17x11, 23.4 px2/ký tự"
+imgs/train/type1_263.jpg,train,36C 38924,illegible,
+imgs/train/type3_791.jpg,train,86LD 00013,exact_duplicate,trùng MD5 với imgs/train/type3_786.jpg
+imgs/train/type4_367.jpg,train,80A 31889,too_small,"25x8, 25.0 px2/ký tự"
+imgs/train/type2_696.jpg,train,60AA 29890,illegible,
+imgs/train/type3_591.jpg,train,68HC 00020,no_plate,
+imgs/train/type3_790.jpg,train,79MĐ1 02340,exact_duplicate,trùng MD5 với imgs/train/type3_785.jpg
+imgs/train/type2_986.jpg,train,60AA 37878,no_plate,
+imgs/train/type3_711.jpg,train,60MĐ1 01927,exact_duplicate,trùng MD5 với imgs/train/type3_706.jpg
+imgs/train/type7_506.jpg,train,50E 05088,no_plate,
+imgs/train/type4_599.jpg,train,36A 00922,no_plate,
+imgs/train/type1_327.jpg,train,70A 2679,label_mismatch,"Ảnh: EF-2791, nhãn: 70A 2679"
+imgs/train/type7_481.jpg,train,63B 01345,illegible,
+imgs/train/type5_289.jpg,train,VT 2397,no_plate,
+imgs/train/type3_938.jpg,train,79SA 0217,no_plate,
+imgs/train/type3_920.jpg,train,79LD 00132,too_small,"24x10, 26.7 px2/ký tự"
+imgs/train/type1_469.jpg,train,83K 1542,no_plate,
+imgs/train/type3_954.jpg,train,79LD 00254,exact_duplicate,trùng MD5 với imgs/train/type3_949.jpg
+imgs/train/type7_941.jpg,train,29E 00940,illegible,
+imgs/train/type3_972.jpg,train,68LA 0144,illegible,
+imgs/train/type3_212.jpg,train,29LD 06616,illegible,
+imgs/train/type7_597.jpg,train,29B 20545,too_small,"15x11, 20.6 px2/ký tự"
+imgs/train/type1_700.jpg,train,30K 06171,truncated,
+imgs/train/car_204.jpg,train,89A 10868,exact_duplicate,trùng MD5 với imgs/train/car_119.jpg
+imgs/train/type3_304.jpg,train,72HC 00405,exact_duplicate,trùng MD5 với imgs/train/type3_299.jpg
+imgs/train/type3_475.jpg,train,34SA 0199,no_plate,
+imgs/train/car_472.jpg,train,30A 26144,exact_duplicate,trùng MD5 với imgs/train/car_16.jpg
+imgs/train/type7_837.jpg,train,51B 30748,illegible,
+imgs/train/type4_924.jpg,train,31A 6012,illegible,
+imgs/train/type3_690.jpg,train,60MĐ1 01161,exact_duplicate,trùng MD5 với imgs/train/type3_685.jpg
+imgs/train/type4_425.jpg,train,50CD 00044,too_small,"22x12, 29.3 px2/ký tự"
+imgs/train/type5_483.jpg,train,BT 5263,illegible,
+imgs/train/type3_795.jpg,train,79MĐ1 03720,illegible,
+imgs/train/type3_245.jpg,train,43HC 00041,no_plate,
+imgs/train/type3_146.jpg,train,50RM 02323,no_plate,
+imgs/train/type4_966.jpg,train,60CD 00011,illegible,
+imgs/train/type5_179.jpg,train,TC 3038,no_plate,
+imgs/train/type7_044.jpg,train,36B 03205,no_plate,
+imgs/train/type2_269.jpg,train,60AA 42853,no_plate,
+imgs/train/type5_086.jpg,train,VT 1786,illegible,
+imgs/train/car_402.jpg,train,30E 72066,truncated,
+imgs/train/type3_764.jpg,train,50LD 04892,exact_duplicate,trùng MD5 với imgs/train/type3_759.jpg
+imgs/train/type4_542.jpg,train,15A 01268,too_small,"19x9, 21.4 px2/ký tự"
+imgs/train/type2_621.jpg,train,43C1 80870,label_mismatch,"Ảnh: chỉ dòng trên 92-D1, nhãn: 43C1 80870"
+imgs/train/type3_147.jpg,train,50RM 00362,illegible,
+imgs/train/type4_038.jpg,train,60CD 00013,no_plate,
+imgs/train/car_473.jpg,train,30F 50483,exact_duplicate,trùng MD5 với imgs/train/car_332.jpg
+imgs/train/type5_143.jpg,train,KP 4614,too_small,"16x8, 21.3 px2/ký tự"
+imgs/train/type7_162.jpg,train,50H 05493,illegible,
+imgs/train/type3_820.jpg,train,50LD 03809,too_small,"24x7, 18.7 px2/ký tự"
+imgs/train/type5_312.jpg,train,FH 1468,no_plate,
+imgs/train/type3_873.jpg,train,79HC 00021,exact_duplicate,trùng MD5 với imgs/train/type3_868.jpg
+imgs/train/type5_443.jpg,train,QH 5987,illegible,
+imgs/train/type3_841.jpg,train,79LD 00113,illegible,
+imgs/train/type3_557.jpg,train,60MĐ1 01825,illegible,
+imgs/train/type3_130.jpg,train,72HC 00025,exact_duplicate,trùng MD5 với imgs/train/type3_125.jpg
+imgs/train/type4_608.jpg,train,36A 00086,illegible,
+imgs/train/type3_037.jpg,train,15MĐ5 55330,illegible,
+imgs/train/car_245.jpg,train,29V 1910,exact_duplicate,trùng MD5 với imgs/train/car_121.jpg
+imgs/train/type2_221.jpg,train,60A1 00957,illegible,
+imgs/train/car_166.jpg,train,30F 32643,exact_duplicate,trùng MD5 với imgs/train/car_106.jpg
+imgs/train/type5_251.jpg,train,KT 5858,illegible,
+imgs/train/type4_645.jpg,train,38A 00406,no_plate,
+imgs/train/type4_395.jpg,train,80B 2643,no_plate,
+imgs/train/type3_917.jpg,train,79LD 00136,illegible,
+imgs/train/type5_444.jpg,train,QH 5987,illegible,
+imgs/train/type2_299.jpg,train,72T2 5183,illegible,
+imgs/train/type3_792.jpg,train,29HC 00036,exact_duplicate,trùng MD5 với imgs/train/type3_787.jpg
+imgs/train/car_352.jpg,train,30A 31588,exact_duplicate,trùng MD5 với imgs/train/car_338.jpg
+imgs/train/type3_659.jpg,train,68HC 00063,no_plate,
+imgs/train/type3_601.jpg,train,68HC 00027,no_plate,
+imgs/train/type7_905.jpg,train,50H 51786,no_plate,
+imgs/train/type3_859.jpg,train,79LA 0153,illegible,
+imgs/train/type3_951.jpg,train,79KT 00014,exact_duplicate,trùng MD5 với imgs/train/type3_946.jpg
+imgs/train/type1_098.jpg,train,29A 22360,truncated,
+imgs/train/type7_629.jpg,train,72H 02128,too_small,"19x11, 26.1 px2/ký tự"
+imgs/train/type5_235.jpg,train,PK 5198,illegible,
+imgs/train/type7_588.jpg,train,29F 02060,too_small,"17x13, 27.6 px2/ký tự"
+imgs/train/type3_570.jpg,train,68HC 00006,no_plate,
+imgs/train/type2_281.jpg,train,60B1 00438,no_plate,
+imgs/train/type3_710.jpg,train,15MĐ6 75021,exact_duplicate,trùng MD5 với imgs/train/type3_705.jpg
+imgs/train/type2_311.jpg,train,29A1 15535,no_plate,
+imgs/train/type3_674.jpg,train,29LA 4633,too_small,"17x14, 29.8 px2/ký tự"
+imgs/train/type3_134.jpg,train,86LD 00212,exact_duplicate,trùng MD5 với imgs/train/type3_129.jpg
+imgs/train/type7_968.jpg,train,51C 15984,no_plate,
+imgs/train/type7_594.jpg,train,29B 18766,too_small,"16x11, 22.0 px2/ký tự"
+imgs/train/type3_303.jpg,train,72TĐ 00310,exact_duplicate,trùng MD5 với imgs/train/type3_298.jpg
+imgs/train/type3_832.jpg,train,98LD 0017,exact_duplicate,trùng MD5 với imgs/train/type3_827.jpg
+imgs/train/type7_096.jpg,train,29H 73087,no_plate,
+imgs/train/type1_459.jpg,train,81C 13687,illegible,
+imgs/train/type3_691.jpg,train,60TĐ 00005,no_plate,
+imgs/train/type1_688.jpg,train,94C 07601,no_plate,
+imgs/train/type3_794.jpg,train,79MĐ1 04296,exact_duplicate,trùng MD5 với imgs/train/type3_789.jpg
+imgs/train/type5_171.jpg,train,HH 6164,illegible,
+imgs/train/type4_778.jpg,train,43E 0975,illegible,
+imgs/val/type3_712.jpg,val,60MĐ1 01657,exact_duplicate,trùng MD5 với imgs/train/type3_707.jpg
+imgs/val/type3_070.jpg,val,29CD 00245,too_small,"24x11, 29.3 px2/ký tự"
+imgs/val/type4_382.jpg,val,80A 06257,too_small,"16x8, 16.0 px2/ký tự"
+imgs/val/type1_647.jpg,val,30A 10504,truncated,
+imgs/val/type4_356.jpg,val,80A 00094,too_small,"24x8, 24.0 px2/ký tự"
+imgs/val/type3_521.jpg,val,60MĐ2 50102,exact_duplicate,trùng MD5 với imgs/val/type3_516.jpg
+imgs/val/type3_851.jpg,val,79LD 00143,too_small,"22x12, 29.3 px2/ký tự"
+imgs/val/type4_354.jpg,val,29A 02007,no_plate,
+imgs/val/type3_833.jpg,val,29LD 01205,exact_duplicate,trùng MD5 với imgs/train/type3_828.jpg
+imgs/val/type3_628.jpg,val,68HC 00042,no_plate,
+imgs/val/type7_659.jpg,val,50H 50403,no_plate,
+imgs/val/car_443.jpg,val,30F 51443,exact_duplicate,trùng MD5 với imgs/train/car_155.jpg
+imgs/val/type7_844.jpg,val,51B 21104,no_plate,
+imgs/val/type3_922.jpg,val,60LD 00656,too_small,"23x10, 25.6 px2/ký tự"
+imgs/val/type7_585.jpg,val,53N 4314,illegible,
+imgs/val/type3_952.jpg,val,79LD 00254,no_plate,
+imgs/val/type3_522.jpg,val,60MĐ1 01563,exact_duplicate,trùng MD5 với imgs/train/type3_517.jpg
+imgs/val/type3_613.jpg,val,68HC 00033,no_plate,
+imgs/val/type7_595.jpg,val,29F 00217,too_small,"15x10, 18.8 px2/ký tự"
+imgs/val/type7_880.jpg,val,51H 18036,too_small,"14x11, 19.2 px2/ký tự"
+imgs/val/type3_932.jpg,val,79SA 0169,exact_duplicate,trùng MD5 với imgs/train/type3_927.jpg
+imgs/val/type7_839.jpg,val,51B 26967,too_small,"16x12, 24.0 px2/ký tự"
+imgs/val/type1_605.jpg,val,79C 10709,no_plate,
+imgs/val/type7_150.jpg,val,43A 28930,illegible,
+imgs/val/type3_311.jpg,val,60MĐ1 02626,illegible,
+imgs/val/car_397.jpg,val,90A 07718,exact_duplicate,trùng MD5 với imgs/train/car_205.jpg
+imgs/val/type4_544.jpg,val,80A 06818,too_small,"24x8, 24.0 px2/ký tự"
+imgs/val/type3_923.jpg,val,79LD 00095,too_small,"24x11, 29.3 px2/ký tự"
+imgs/val/type7_818.jpg,val,51G 64148,too_small,"19x12, 28.5 px2/ký tự"
+imgs/val/type4_026.jpg,val,29A 01175,too_small,"23x10, 28.8 px2/ký tự"
+imgs/val/type7_692.jpg,val,51F 64182,illegible,
+imgs/val/car_543.jpg,val,30G 43755,exact_duplicate,trùng MD5 với imgs/train/car_292.jpg
+imgs/val/type5_205.jpg,val,KP 4009,truncated,
+imgs/val/car_190.jpg,val,29C 82506,exact_duplicate,trùng MD5 với imgs/train/car_462.jpg
+imgs/val/type7_591.jpg,val,29B 18781,illegible,
+imgs/val/type3_872.jpg,val,79HC 00021,exact_duplicate,trùng MD5 với imgs/val/type3_867.jpg
+imgs/val/car_337.jpg,val,29D 08722,exact_duplicate,trùng MD5 với imgs/train/car_124.jpg
+imgs/val/type3_058.jpg,val,50TĐ 03042,exact_duplicate,trùng MD5 với imgs/train/type3_063.jpg
+imgs/val/type3_903.jpg,val,49HC 00005,exact_duplicate,trùng MD5 với imgs/train/type3_898.jpg
+imgs/val/type7_316.jpg,val,86B 01315,no_plate,
+imgs/val/type5_129.jpg,val,TC 3427,too_small,"17x8, 22.7 px2/ký tự"
+imgs/val/type3_064.jpg,val,29KT 10352,exact_duplicate,trùng MD5 với imgs/train/type3_059.jpg
+imgs/val/type3_649.jpg,val,68HC 00057,no_plate,
+imgs/val/type1_810.jpg,val,26C 08983,too_small,"13x11, 17.9 px2/ký tự"
+imgs/val/type2_302.jpg,val,53X8 8174,illegible,
+imgs/val/type3_055.jpg,val,50TĐ 03010,exact_duplicate,trùng MD5 với imgs/train/type3_060.jpg
+imgs/val/type3_760.jpg,val,68MĐ8 00818,exact_duplicate,trùng MD5 với imgs/train/type3_755.jpg
+imgs/val/type3_761.jpg,val,15MĐ6 74757,exact_duplicate,trùng MD5 với imgs/train/type3_756.jpg
+imgs/val/type4_424.jpg,val,50CD 00043,too_small,"19x13, 27.4 px2/ký tự"
+imgs/val/type5_154.jpg,val,TM 3434,too_small,"16x8, 21.3 px2/ký tự"
+imgs/val/type3_848.jpg,val,79SA 0139,no_plate,
+imgs/val/type4_119.jpg,val,29A 02645,too_small,"20x10, 25.0 px2/ký tự"
+imgs/val/type4_413.jpg,val,80A 03078,too_small,"22x10, 27.5 px2/ký tự"
+imgs/val/type2_170.jpg,val,29L1 99626,no_plate,
+imgs/val/type3_947.jpg,val,79LD 00254,no_plate,
+imgs/val/type3_390.jpg,val,29LD 32846,illegible,
+imgs/val/car_258.jpg,val,30A 34588,exact_duplicate,trùng MD5 với imgs/train/car_448.jpg
+imgs/val/type3_897.jpg,val,49HC 00002,exact_duplicate,trùng MD5 với imgs/train/type3_902.jpg
+imgs/val/type4_627.jpg,val,73A 00551,no_plate,
+imgs/val/type3_131.jpg,val,50LD 21154,exact_duplicate,trùng MD5 với imgs/train/type3_126.jpg
+imgs/val/type3_524.jpg,val,60MĐ5 50244,illegible,
+imgs/val/type3_945.jpg,val,79LD 00234,exact_duplicate,trùng MD5 với imgs/train/type3_950.jpg
+imgs/val/car_143.jpg,val,30F 72928,exact_duplicate,trùng MD5 với imgs/train/car_200.jpg
+imgs/val/type5_278.jpg,val,KT 6023,label_mismatch,"Ảnh: biển dân sự 30.. 697.., nhãn biển quân đội KT 6023"
+imgs/val/car_147.jpg,val,29A 77998,exact_duplicate,trùng MD5 với imgs/train/car_82.jpg
+imgs/val/type3_597.jpg,val,68HC 00024,no_plate,
+imgs/val/type3_561.jpg,val,68HC 00001,no_plate,
+imgs/val/type4_112.jpg,val,47A 00412,no_plate,
+imgs/val/car_32.jpg,val,30G 40304,exact_duplicate,trùng MD5 với imgs/val/car_288.jpg
+imgs/val/type3_520.jpg,val,60MĐ1 01924,exact_duplicate,trùng MD5 với imgs/train/type3_515.jpg
+imgs/val/type7_295.jpg,val,50H 31638,illegible,
+imgs/val/type7_083.jpg,val,57L 4992,illegible,
+imgs/val/car_260.jpg,val,30F 97025,exact_duplicate,trùng MD5 với imgs/train/car_405.jpg
+imgs/val/type3_763.jpg,val,60LD 00098,exact_duplicate,trùng MD5 với imgs/train/type3_758.jpg
+imgs/val/type2_841.jpg,val,71H5 0449,truncated,
+imgs/val/type3_846.jpg,val,92SA 0086,no_plate,
+imgs/val/type1_465.jpg,val,51D 22735,too_small,"17x13, 27.6 px2/ký tự"
+imgs/val/car_305.jpg,val,30F 44580,exact_duplicate,trùng MD5 với imgs/val/car_17.jpg
+imgs/val/type7_828.jpg,val,51H 12710,illegible,
+imgs/val/type3_793.jpg,val,86MĐ9 00463,exact_duplicate,trùng MD5 với imgs/train/type3_788.jpg
+imgs/val/type4_995.jpg,val,29A 02230,no_plate,
+imgs/val/type3_519.jpg,val,60MĐ5 50244,illegible,
+imgs/val/type7_552.jpg,val,17F 00530,no_plate,
+imgs/val/type3_850.jpg,val,50LD 08189,too_small,"20x10, 22.2 px2/ký tự"
+imgs/val/type5_168.jpg,val,VT 2401,illegible,
+imgs/val/car_104.jpg,val,30G 58236,exact_duplicate,trùng MD5 với imgs/train/car_486.jpg
+imgs/val/type4_402.jpg,val,80A 06203,too_small,"19x9, 21.4 px2/ký tự"
+imgs/val/type7_819.jpg,val,51H 33987,too_small,"19x12, 28.5 px2/ký tự"
+imgs/val/type7_698.jpg,val,50H 38634,illegible,
+imgs/val/car_599.jpg,val,30A 97571,exact_duplicate,trùng MD5 với imgs/train/car_181.jpg
+imgs/val/car_581.jpg,val,30F 03523,exact_duplicate,trùng MD5 với imgs/train/car_203.jpg
+imgs/val/type3_953.jpg,val,86LD 00013,exact_duplicate,trùng MD5 với imgs/train/type3_948.jpg
+imgs/val/type3_830.jpg,val,16LD 0909,exact_duplicate,trùng MD5 với imgs/train/type3_825.jpg
+imgs/val/type3_866.jpg,val,79LD 00044,exact_duplicate,trùng MD5 với imgs/train/type3_871.jpg
+imgs/val/type3_046.jpg,val,50LD 00868,illegible,
+imgs/val/type7_546.jpg,val,29G 00440,too_small,"16x10, 20.0 px2/ký tự"
+imgs/val/type7_031.jpg,val,34B 02020,illegible,

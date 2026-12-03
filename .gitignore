@@ -1,0 +1,9 @@
+# Dataset detection (~1.9 GB) — quá lớn cho GitHub, chỉ giữ README/reports/dataset.yaml
+archive/
+archive_clean/images/
+archive_clean/labels/
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

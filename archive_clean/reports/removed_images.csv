@@ -1,0 +1,48 @@
+﻿img,split,reason,detail
+images/train/Hung_0254.png,train,missing_annotation,Ảnh có biển rõ ràng nhưng không được gán nhãn (sẽ dạy mô hình coi biển là nền)
+images/train/Tgmt_0019.png,train,exact_duplicate,trùng MD5 với images/train/Tgmt_0013.png; lệch toạ độ tối đa 0.008
+images/train/Tgmt_0125.png,train,exact_duplicate,trùng MD5 với images/train/Tgmt_0039.png; lệch toạ độ tối đa 0.009
+images/train/Tgmt_0135.png,train,exact_duplicate,trùng MD5 với images/train/Tgmt_0052.png; lệch toạ độ tối đa 0.004
+images/train/Tgmt_0176.png,train,exact_duplicate,trùng MD5 với images/train/Tgmt_0047.png; lệch toạ độ tối đa 0.004
+images/train/Tgmt_0263.png,train,exact_duplicate,trùng MD5 với images/train/Tgmt_0235.png; lệch toạ độ tối đa 0.008
+images/train/Tgmt_0264.png,train,exact_duplicate,trùng MD5 với images/train/Tgmt_0241.png; lệch toạ độ tối đa 0.007
+images/train/Tgmt_0272.png,train,exact_duplicate,trùng MD5 với images/train/Tgmt_0234.png; lệch toạ độ tối đa 0.006
+images/train/Tgmt_0274.png,train,exact_duplicate,trùng MD5 với images/train/Tgmt_0271.png; lệch toạ độ tối đa 0.003
+images/train/Tgmt_0315.png,train,exact_duplicate,trùng MD5 với images/train/Tgmt_0228.png; lệch toạ độ tối đa 0.008
+images/train/Tgmt_0326.png,train,exact_duplicate,trùng MD5 với images/train/Tgmt_0236.png; lệch toạ độ tối đa 0.017
+images/train/Tgmt_0327.png,train,exact_duplicate,trùng MD5 với images/train/Tgmt_0325.png; lệch toạ độ tối đa 0.005
+images/train/Tgmt_0346.png,train,exact_duplicate,trùng MD5 với images/train/Tgmt_0233.png; lệch toạ độ tối đa 0.014
+images/train/Tgmt_0360.png,train,exact_duplicate,trùng MD5 với images/train/Tgmt_0238.png; lệch toạ độ tối đa 0.020
+images/train/Tgmt_0378.png,train,exact_duplicate,trùng MD5 với images/train/Tgmt_0247.png; lệch toạ độ tối đa 0.007
+images/train/Tgmt_0383.png,train,exact_duplicate,trùng MD5 với images/train/Tgmt_0381.png; lệch toạ độ tối đa 0.005
+images/train/Tgmt_0493.png,train,exact_duplicate,trùng MD5 với images/train/Tgmt_0492.png; lệch toạ độ tối đa 0.007
+images/train/Tgmt_0496.png,train,exact_duplicate,trùng MD5 với images/train/Tgmt_0495.png; lệch toạ độ tối đa 0.009
+images/train/Tgmt_0503.png,train,exact_duplicate,trùng MD5 với images/train/Tgmt_0394.png; lệch toạ độ tối đa 0.005
+images/train/Tgmt_0603.png,train,exact_duplicate,trùng MD5 với images/train/Tgmt_0395.png; lệch toạ độ tối đa 0.014
+images/train/Tgmt_0730.png,train,exact_duplicate,trùng MD5 với images/train/Tgmt_0728.png; lệch toạ độ tối đa 0.006
+images/train/Tgmt_0757.png,train,exact_duplicate,trùng MD5 với images/train/Tgmt_0691.png; lệch toạ độ tối đa 0.005
+images/train/Tgmt_0786.png,train,exact_duplicate,trùng MD5 với images/train/Tgmt_0689.png; lệch toạ độ tối đa 0.006
+images/train/Tgmt_0793.png,train,exact_duplicate,trùng MD5 với images/train/Tgmt_0792.png; lệch toạ độ tối đa 0.007
+images/train/Tgmt_0796.png,train,exact_duplicate,trùng MD5 với images/train/Tgmt_0785.png; lệch toạ độ tối đa 0.014
+images/train/Tgmt_0822.png,train,exact_duplicate,trùng MD5 với images/train/Tgmt_0821.png; lệch toạ độ tối đa 0.014
+images/train/Tgmt_0824.png,train,bad_box,Box chỉ ôm dòng trên của biển 2 dòng - không sửa chính xác được; bỏ box sẽ biến biển thành 'nền' nên loại cả ảnh
+images/train/Tgmt_0828.png,train,exact_duplicate,trùng MD5 với images/train/Tgmt_0827.png; lệch toạ độ tối đa 0.004
+images/train/Tgmt_0872.png,train,exact_duplicate,trùng MD5 với images/train/Tgmt_0871.png; lệch toạ độ tối đa 0.006
+images/train/Tgmt_0889.png,train,bad_box,Box chỉ ôm dòng trên của biển 2 dòng - không sửa chính xác được; bỏ box sẽ biến biển thành 'nền' nên loại cả ảnh
+images/val/Tgmt_0044.png,val,exact_duplicate,trùng MD5 với images/train/Tgmt_0107.png; lệch toạ độ tối đa 0.008
+images/val/Tgmt_0084.png,val,exact_duplicate,trùng MD5 với images/train/Tgmt_0045.png; lệch toạ độ tối đa 0.008
+images/val/Tgmt_0122.png,val,exact_duplicate,trùng MD5 với images/train/Tgmt_0052.png; lệch toạ độ tối đa 0.006
+images/val/Tgmt_0146.png,val,exact_duplicate,trùng MD5 với images/val/Tgmt_0145.png; lệch toạ độ tối đa 0.008
+images/val/Tgmt_0187.png,val,exact_duplicate,trùng MD5 với images/train/Tgmt_0189.png; lệch toạ độ tối đa 0.003
+images/val/Tgmt_0211.png,val,exact_duplicate,trùng MD5 với images/train/Tgmt_0178.png; lệch toạ độ tối đa 0.005
+images/val/Tgmt_0221.png,val,exact_duplicate,trùng MD5 với images/train/Tgmt_0035.png; lệch toạ độ tối đa 0.008
+images/val/Tgmt_0262.png,val,exact_duplicate,trùng MD5 với images/train/Tgmt_0258.png; lệch toạ độ tối đa 0.002
+images/val/Tgmt_0269.png,val,exact_duplicate,trùng MD5 với images/train/Tgmt_0240.png; lệch toạ độ tối đa 0.005
+images/val/Tgmt_0282.png,val,exact_duplicate,trùng MD5 với images/train/Tgmt_0239.png; lệch toạ độ tối đa 0.005
+images/val/Tgmt_0304.png,val,exact_duplicate,trùng MD5 với images/val/Tgmt_0242.png; lệch toạ độ tối đa 0.005
+images/val/Tgmt_0490.png,val,exact_duplicate,trùng MD5 với images/train/Tgmt_0489.png; lệch toạ độ tối đa 0.009
+images/val/Tgmt_0685.png,val,exact_duplicate,trùng MD5 với images/train/Tgmt_0684.png; lệch toạ độ tối đa 0.004
+images/val/Tgmt_0711.png,val,exact_duplicate,trùng MD5 với images/train/Tgmt_0002.png; lệch toạ độ tối đa 0.009
+images/val/Tgmt_0817.png,val,exact_duplicate,trùng MD5 với images/train/Tgmt_0815.png; lệch toạ độ tối đa 0.006
+images/val/Tgmt_0852.png,val,exact_duplicate,trùng MD5 với images/train/Tgmt_0697.png; lệch toạ độ tối đa 0.008
+images/val/Tgmt_0857.png,val,exact_duplicate,trùng MD5 với images/train/Tgmt_0858.png; lệch toạ độ tối đa 0.008

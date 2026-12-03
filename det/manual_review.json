@@ -1,0 +1,226 @@
+{
+  "_doc": "Quyết định duyệt thủ công cho dataset phát hiện `archive`. Box tham chiếu theo 'id#line' (line = số dòng trong file nhãn, bắt đầu từ 0).",
+  "class_fixes": {
+    "Tgmt_0346#0": {
+      "new": 1,
+      "note": "Biển vuông 2 dòng 30F 490.56, bị gán BSD"
+    },
+    "Tgmt_0563#0": {
+      "new": 1,
+      "note": "Biển vuông 2 dòng 36A 041.04, bị gán BSD"
+    },
+    "Tgmt_0724#0": {
+      "new": 1,
+      "note": "Biển vuông 2 dòng 29A 095.86, bị gán BSD"
+    },
+    "Dieu_0193#0": {
+      "new": 1,
+      "note": "Biển xe máy 2 dòng 71-C2 635.10, bị gán BSD"
+    },
+    "Tgmt_0508#0": {
+      "new": 1,
+      "note": "Biển vuông 2 dòng 30G 215.92, bị gán BSD"
+    },
+    "Hung_0221#0": {
+      "new": 0,
+      "note": "Biển dài 1 dòng 51K-664.58, bị gán BSV"
+    }
+  },
+  "drop_images": {
+    "bad_box": {
+      "_desc": "Box chỉ ôm dòng trên của biển 2 dòng - không sửa chính xác được; bỏ box sẽ biến biển thành 'nền' nên loại cả ảnh",
+      "ids": [
+        "Tgmt_0824",
+        "Tgmt_0889"
+      ]
+    },
+    "missing_annotation": {
+      "_desc": "Ảnh có biển rõ ràng nhưng không được gán nhãn (sẽ dạy mô hình coi biển là nền)",
+      "ids": [
+        "Hung_0254"
+      ]
+    }
+  },
+  "same_vehicle_pairs": {
+    "_desc": "Các cặp ảnh có dhash toàn ảnh 13-24 đã xem bằng mắt: CÙNG một xe. (Cặp dhash <= 12 và cặp có cùng chữ trên biển - ghép với lp_ocr_dataset_vi_clean - được det/02_clean tính tự động.)",
+    "pairs": [
+      [
+        "greenpack_0251",
+        "greenpack_0253"
+      ],
+      [
+        "carlong_0141",
+        "carlong_0849"
+      ],
+      [
+        "carlong_0365",
+        "carlong_0411"
+      ],
+      [
+        "greenpack_1396",
+        "greenpack_1401"
+      ],
+      [
+        "carlong_0296",
+        "carlong_0523"
+      ],
+      [
+        "carlong_0066",
+        "carlong_0225"
+      ],
+      [
+        "carlong_0072",
+        "carlong_0230"
+      ],
+      [
+        "carlong_0024",
+        "carlong_0025"
+      ],
+      [
+        "carlong_0109",
+        "carlong_0755"
+      ],
+      [
+        "carlong_0125",
+        "carlong_0127"
+      ],
+      [
+        "carlong_0230",
+        "carlong_0379"
+      ],
+      [
+        "carlong_0110",
+        "carlong_0756"
+      ],
+      [
+        "carlong_0924",
+        "carlong_0097"
+      ],
+      [
+        "carlong_0603",
+        "carlong_0348"
+      ],
+      [
+        "carlong_0973",
+        "carlong_0795"
+      ],
+      [
+        "carlong_0187",
+        "carlong_0609"
+      ],
+      [
+        "carlong_0597",
+        "carlong_0981"
+      ],
+      [
+        "carlong_0226",
+        "carlong_0067"
+      ],
+      [
+        "carlong_0122",
+        "carlong_0452"
+      ],
+      [
+        "carlong_0126",
+        "carlong_0291"
+      ],
+      [
+        "carlong_0598",
+        "carlong_0982"
+      ],
+      [
+        "carlong_0122",
+        "carlong_0889"
+      ],
+      [
+        "greenpack_0024",
+        "greenpack_0035"
+      ],
+      [
+        "greenpack_1366",
+        "greenpack_1379"
+      ],
+      [
+        "carlong_0226",
+        "carlong_0678"
+      ],
+      [
+        "carlong_0103",
+        "carlong_0705"
+      ]
+    ]
+  },
+  "different_vehicle_pairs": {
+    "_desc": "Cặp dhash 13-24 đã xem: KHÁC xe (cùng camera cố định) - không gom",
+    "pairs": [
+      [
+        "greenpack_0234",
+        "greenpack_0394"
+      ],
+      [
+        "greenpack_1405",
+        "greenpack_0448"
+      ],
+      [
+        "greenpack_0174",
+        "greenpack_0398"
+      ],
+      [
+        "greenpack_0394",
+        "greenpack_0620"
+      ],
+      [
+        "carlong_0014",
+        "carlong_0018"
+      ],
+      [
+        "greenpack_0234",
+        "greenpack_0620"
+      ],
+      [
+        "greenpack_0481",
+        "greenpack_1624"
+      ],
+      [
+        "greenpack_0213",
+        "greenpack_0749"
+      ],
+      [
+        "carlong_0015",
+        "carlong_0019"
+      ],
+      [
+        "greenpack_0336",
+        "greenpack_0574"
+      ],
+      [
+        "greenpack_0093",
+        "greenpack_0543"
+      ],
+      [
+        "greenpack_0149",
+        "greenpack_0357"
+      ],
+      [
+        "greenpack_0583",
+        "greenpack_0592"
+      ],
+      [
+        "greenpack_0201",
+        "greenpack_0274"
+      ],
+      [
+        "greenpack_0543",
+        "greenpack_0642"
+      ]
+    ]
+  },
+  "verified_keep": {
+    "_desc": "Đã xem, giữ nguyên: biển xoay mạnh (|góc|>25°), polygon lệch do biển bị khung ảnh cắt, biển nhìn rất xiên (dải mảnh), biển nhỏ/mờ - đều là biển thật",
+    "note": "Polygon 5-6 điểm được sửa tự động bằng to_quad (kéo dài cạnh kề -> khôi phục góc), đã kiểm tra bằng mắt cả 57 box"
+  },
+  "known_limitations": [
+    "Rò rỉ theo xe chỉ khử triệt để cho các biển biết chữ (ghép được với lp_ocr_dataset_vi_clean). Cùng một xe có thể có dhash > 24 (camera cố định); cần OCR đọc chữ toàn bộ biển rồi gom nhóm lại.",
+    "Biển ở xa/rất nhỏ thường không được gán nhãn (quy ước của bộ dữ liệu)."
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "input_images": 4578,
+  "input_boxes": 5200,
+  "input_split": {
+    "train": 3433,
+    "val": 1145
+  },
+  "removed_images": {
+    "missing_annotation": 1,
+    "exact_duplicate": 44,
+    "bad_box": 2
+  },
+  "box_fixes": {
+    "reorder": 410,
+    "polygon->quad": 57,
+    "clip": 4,
+    "class": 6
+  },
+  "same_vehicle_groups": 57,
+  "images_in_groups": 126,
+  "moved_between_splits": {
+    "train->val": 16,
+    "val->train": 2
+  },
+  "output_images": {
+    "train": 3389,
+    "val": 1142
+  },
+  "output_boxes": {
+    "train/BSD": 1204,
+    "train/BSV": 2639,
+    "val/BSD": 404,
+    "val/BSV": 906
+  },
+  "plates_matched_with_ocr": 432,
+  "same_text_pairs": 32,
+  "e2e_eval_exclude_images": 79
+}

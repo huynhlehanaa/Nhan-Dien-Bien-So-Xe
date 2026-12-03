@@ -1,0 +1,6 @@
+﻿file,old,new,source
+imgs/train/mb_110.jpg,54N5  6409,54N5 6409,auto: chuẩn hóa khoảng trắng/Unicode
+imgs/train/mb_246.jpg,70EA 00557 ,70EA 00557,auto: chuẩn hóa khoảng trắng/Unicode
+imgs/train/car_352.jpg,30A 31588,30A 34588,manual: Ảnh trùng hệt car_338; biển đọc rõ 30A-345.88 (nhãn cũ 30A 31588 gõ sai)
+imgs/train/car_390.jpg,B0E90955,30E 90955,"manual: Biển đọc rõ 30E-909.55 (nhãn cũ B0E90955: sai 3->B, thiếu khoảng trắng)"
+imgs/train/car_522.jpg,80G 31553,30G 31553,manual: Ảnh trùng hệt car_553; biển đọc rõ 30G-315.53 (nhãn cũ 80G 31553)

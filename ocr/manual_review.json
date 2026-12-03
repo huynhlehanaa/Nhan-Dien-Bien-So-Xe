@@ -1,0 +1,50 @@
+{
+  "_doc": "Quyết định từ việc duyệt bằng mắt toàn bộ 6.643 ảnh (sắp theo điểm rủi ro) + phóng to 263 ảnh nghi vấn. Key = tên file không đuôi (duy nhất trên toàn dataset).",
+
+  "label_fixes": {
+    "car_352": {"new": "30A 34588", "note": "Ảnh trùng hệt car_338; biển đọc rõ 30A-345.88 (nhãn cũ 30A 31588 gõ sai)"},
+    "car_390": {"new": "30E 90955", "note": "Biển đọc rõ 30E-909.55 (nhãn cũ B0E90955: sai 3->B, thiếu khoảng trắng)"},
+    "car_522": {"new": "30G 31553", "note": "Ảnh trùng hệt car_553; biển đọc rõ 30G-315.53 (nhãn cũ 80G 31553)"}
+  },
+
+  "drop": {
+    "no_plate": {
+      "_desc": "Crop sai: ảnh không chứa biển số (mặt đường, thân xe, lá cây, logo, sticker số điện thoại...)",
+      "ids": ["type4_627","type2_311","type4_526","type1_510","type4_683","type1_469","type4_611","type1_605","type3_561","type3_272","type3_040","type3_846","type3_245","type2_170","type5_179","type3_274","type7_968","type3_720","type3_031","type3_781","type7_904","type3_232","type7_929","type3_947","type3_952","type3_294","type2_281","type3_095","type3_665","type5_312","type3_601","type4_599","type3_597","type4_038","type4_483","type3_259","type3_659","type7_149","type3_241","type5_289",
+              "type3_615","type7_905","type5_247","type2_657","type3_691","type3_686","type3_613","type7_096","type4_112","type3_628","type2_823","type3_649","type3_591",
+              "type3_651","type3_246","type5_155","type3_228","type3_043","type4_354","type3_861","type4_995","type7_844","type7_033","type3_229","type3_937","type3_570","type3_242","type2_986",
+              "type3_146","type2_269","type1_688","type4_645","type4_373","type3_573","type7_552","type4_383","type3_475",
+              "type3_288","type7_044","type7_735","type4_395","type7_316","type4_372","type7_659",
+              "type3_938","type3_848","type7_506","type2_695"]
+    },
+    "truncated": {
+      "_desc": "Biển bị cắt mất một phần, các ký tự trong nhãn không có trong ảnh",
+      "ids": ["car_150","car_156","mb_275","type4_400","type1_647","type1_700","type1_098","type5_398","car_576","type2_841","type1_960","car_402","type5_205"]
+    },
+    "label_mismatch": {
+      "_desc": "Chữ đọc được trên ảnh mâu thuẫn với nhãn, không xác định được nhãn đúng",
+      "ids": ["type1_327","type2_621","type2_865","type5_278","type2_874"],
+      "notes": {
+        "type1_327": "Ảnh: EF-2791, nhãn: 70A 2679",
+        "type2_621": "Ảnh: chỉ dòng trên 92-D1, nhãn: 43C1 80870",
+        "type2_865": "Ảnh: 35-N.. 392.., nhãn: 33 244F8",
+        "type5_278": "Ảnh: biển dân sự 30.. 697.., nhãn biển quân đội KT 6023",
+        "type2_874": "Ảnh mờ đọc 6739, nhãn 6789 - không chắc chắn"
+      }
+    },
+    "illegible": {
+      "_desc": "Có biển nhưng hoàn toàn không đọc được (cháy sáng, quá tối, nhòe, quá nhỏ)",
+      "ids": ["type7_177","type7_539","type7_919","type4_363","type7_698","type4_550","type4_607","type4_632",
+              "type4_630","type1_459","type3_859","type1_509","type2_256","type7_585","type2_299","type2_091","type7_428","type5_251","type3_311","type4_352","type7_837","type3_519","type7_831","type3_524","type7_105","type2_848","type2_590","type5_483","type3_100","type7_295","type4_608","type3_390","type4_778","type2_696","type2_172","type7_828","type7_838",
+              "type5_235","type7_083","type4_966","type7_692","type1_601","type2_302","type7_043","type7_725","type3_042","type3_841","type4_924","type3_046","type3_555","type3_795","type3_416","type3_917","type7_150","type3_037","type3_011","type3_212","type5_168",
+              "type2_624","type3_147","type3_842","type4_541","type2_221","type7_955","type3_957","type2_321","type4_113","type6_084","type7_591","type7_162","type7_958","type4_540","type2_164","type7_056","type4_359","type7_835","type7_031","type7_029","type5_428","type2_767",
+              "type3_414","type5_444","type3_358","type2_854","type1_474","type1_263","type7_941","type4_602","type5_443","type5_171","type7_849","type7_481","type5_170","type3_931","type3_926","type7_743",
+              "type3_972","type3_557","type4_401","type5_086"]
+    }
+  },
+
+  "verified_keep": {
+    "_desc": "Định dạng hiếm/ký tự lạ nhưng đã kiểm tra ảnh - nhãn đúng (biển xe máy kiểu cũ)",
+    "ids": ["type2_827","type2_843","type2_372","type2_394"]
+  }
+}
