@@ -1,0 +1,116 @@
+# ==============================================================================
+# CONTROL SETUP — YOLOv3 SCRATCH (PURE PYTORCH) TREN TAP `archive_clean/` CUA NHOM
+# Toi uu cho Kaggle GPU T4 x2 (Multi-GPU + RAM Cache + channels_last + AMP + EMA)
+# Giu nguyen 100% kien truc YOLOv3 goc (Redmon 2018, Darknet-53, chua custom)
+# ==============================================================================
+
+experiment:
+  name: yolov3_archive_clean_scratch
+  description: "Baseline YOLOv3 (Darknet-53 + FPN 3 scale, pure PyTorch from scratch, chua custom) tren archive_clean/ (train 3389 / val 1142, 0% vehicle leakage)"
+  seed: 42
+  deterministic: false            # Giu seed=42 nhung tat cudnn.deterministic de mo khoa TensorCore/Winograd (~2x nhanh hon tren T4!)
+
+# 1. Du lieu sach cua nhom (archive_clean: 3,389 train / 1,142 val — 100% zero vehicle leakage)
+data:
+  archive_clean_dir: archive_clean
+  e2e_exclude_csv: archive_clean/reports/e2e_eval_exclude.csv
+  splits_dir: det/yolov3/splits
+  class_names:
+    0: BSD                        # Bien so dai (1 dong)
+    1: BSV                        # Bien so vuong (2 dong)
+
+# 2. Kien truc YOLOv3 goc (Redmon & Farhadi, 2018 — chua custom)
+model:
+  arch: yolov3                    # Darknet-53 + FPN 3 scale + Anchor-based Coupled Heads
+  pretrained: false               # Khoi tao ngau nhien hoan toan (khong pretrained)
+  nc: 2
+  strides: [8, 16, 32]            # P3 (80x80), P4 (40x40), P5 (20x20) @640
+  anchors:
+    - [[10, 13], [16, 30], [33, 23]]       # Stride 8  (P3 - bien so nho)
+    - [[30, 61], [62, 45], [59, 119]]      # Stride 16 (P4 - bien so vua)
+    - [[116, 90], [156, 198], [373, 326]]  # Stride 32 (P5 - bien so lon)
+
+# 3. Sieu tham so huan luyen & toi uu hieu nang cho Kaggle 2xT4 GPU
+training:
+  pretrained: false
+  imgsz: 640
+  batch_per_gpu: 16               # 16 tren 1 GPU | tu dong = 32 tren Kaggle 2xT4 (giu nguyen BN stats/GPU!)
+  epochs: 150                     # 150 epochs (chay gon ~1.5-1.8 gio tren Kaggle 2xT4, dung khung 150-300)
+  patience: 0
+  optimizer: SGD
+  lr0: 0.01
+  lrf: 0.01
+  momentum: 0.937
+  weight_decay: 0.0005
+  warmup_epochs: 3.0
+  warmup_momentum: 0.8
+  warmup_bias_lr: 0.1
+  cos_lr: true
+  workers: 4                      # Tu dong gioi han <= os.cpu_count() (Kaggle 4 vCPU, Colab 2 vCPU)
+  device: auto
+  amp: true
+  channels_last: false            # Giu NCHW lien tuc de tranh loi `cudaErrorMisalignedAddress` cua DataParallel 2xT4
+  cache_ram: auto                 # auto -> cache anh da resize vao RAM (~3.8 GB) khi RAM trong >= 8 GB!
+  close_mosaic: 15
+  val_every_n_epochs: 5           # Cham Val moi 5 epoch (tu dong ve 1 o 15 epoch cuoi close_mosaic)
+  grad_clip_norm: 10.0
+  ema: true
+
+# 4. Ham mat mat YOLOv3 goc (Redmon 2018)
+loss:
+  ignore_iou_thresh: 0.50
+  lambda_coord: 1.0
+  lambda_obj: 1.0
+  lambda_noobj: 1.0
+  lambda_cls: 1.0
+  scale_balance: [4.0, 1.0, 0.4]
+
+# 5. Augmentation chuyen biet bien so xe (KHOA CUNG flipud=0.0, fliplr=0.0)
+augmentation:
+  flipud: 0.0
+  fliplr: 0.0
+  hsv_h: 0.015
+  hsv_s: 0.50
+  hsv_v: 0.40
+  degrees: 8.0
+  translate: 0.10
+  scale: 0.50
+  shear: 3.0
+  perspective: 0.0005
+  mosaic: 1.0
+  mixup: 0.0
+  copy_paste: 0.0
+  erasing: 0.0
+  albumentations:
+    enabled: true
+    brightness_contrast:
+      p: 0.50
+      brightness_limit: 0.25
+      contrast_limit: 0.25
+    gaussian_blur:
+      p: 0.20
+      blur_limit: [3, 5]
+    motion_blur:
+      p: 0.20
+      blur_limit: [3, 5]
+    clahe:
+      p: 0.15
+      clip_limit: 2.0
+
+# 6. Luu checkpoint & dau ra
+outputs:
+  checkpoints_dir: det/yolov3/checkpoints/yolov3_archive_clean_scratch
+  results_dir: det/yolov3/results
+  save: true
+  save_last_every: 5              # Chi ghi last.pt (~740MB) moi 5 epoch + epoch cuoi (giam 5x I/O dia tren Kaggle!)
+  save_period: 50                 # Luu moc dinh ky moi 50 epoch (50, 100, 150) + best.pt + last.pt
+
+# 7. Cau hinh danh gia (tren archive_clean/val: Full 1,142 anh + E2E-Clean 1,063 anh)
+evaluation:
+  split: val
+  conf: 0.001
+  iou: 0.60
+  max_det: 300
+  fps_warmup_iters: 30
+  fps_benchmark_images: 200
+  fps_conf: 0.25

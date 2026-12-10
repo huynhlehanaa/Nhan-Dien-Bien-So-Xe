@@ -1,0 +1,2 @@
+﻿Model,Dataset,Pretrained,Epochs,Imgsz,Batch,Seed,Precision,Recall,mAP@50,mAP@50-95,Params (M),GFLOPs,FPS (Inference),FPS (End-to-End),Latency Total (ms),Device
+yolov3_archive_clean_scratch,archive_clean/val,False,150,640,32,42,0.9722,0.954,0.9781,0.7043,61.529,154.55,47.72,14.33,69.77,Tesla T4

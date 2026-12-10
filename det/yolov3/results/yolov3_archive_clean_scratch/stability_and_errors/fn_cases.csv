@@ -1,0 +1,4 @@
+﻿filename,source,gt_cls,size_bucket,max_pred_iou,fn_reason
+Hung_0192.png,Hung,BSV,Small (<0.5% img),0.0,missed_completely
+Hung_0330.png,Hung,BSV,Small (<0.5% img),0.0,missed_completely
+Tgmt_0837.png,Tgmt,BSV,Medium (0.5%-2.5%),0.0,missed_completely
