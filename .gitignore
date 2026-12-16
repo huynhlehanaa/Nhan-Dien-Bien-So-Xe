@@ -2,6 +2,7 @@
 archive/
 archive_clean/images/
 archive_clean/labels/
+archive_clean.zip
 
 # Python / Jupyter
 __pycache__/
@@ -10,3 +11,10 @@ __pycache__/
 
 # Training checkpoints (nặng, chỉ dùng để resume); giữ lại thư mục deploy/ trong Git
 ocr/**/outputs/checkpoints/
+# YOLOv3 training artifacts & weights (nặng, không đẩy lên GitHub)
+det/yolov3/checkpoints/
+det/yolov3/data/
+det/yolov3/runs/
+*.pt
+*.pth
+val_predictions_cache.pkl

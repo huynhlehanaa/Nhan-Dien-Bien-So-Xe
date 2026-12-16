@@ -1,0 +1,15 @@
+{
+  "saved_at": "2026-12-06T03:03:51",
+  "experiment_name": "yolov3_archive_clean_scratch",
+  "dataset": "archive_clean (train 3389 / val 1142)",
+  "arch": "YOLOv3 (Darknet-53 + FPN 3 scale, Pure PyTorch from scratch)",
+  "pretrained": false,
+  "epochs": 150,
+  "batch_size": 32,
+  "num_gpus": 2,
+  "seed": 42,
+  "train_time_minutes": 115.94,
+  "best_fitness": 0.7477,
+  "split_sha256": "50b60f8c2e5ab4cf7a5ff704f9c4cc02592683580e7f16b955e5be78afbc81f5",
+  "best_checkpoint": "/kaggle/working/yolov3_outputs/checkpoints/yolov3_archive_clean_scratch/best.pt"
+}
