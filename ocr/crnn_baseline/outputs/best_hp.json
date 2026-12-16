@@ -1,0 +1,12 @@
+{
+  "name": "lr1e3_h256_d25",
+  "lr": 0.001,
+  "rnn_hidden": 256,
+  "dropout": 0.25,
+  "hp_epochs": 45,
+  "best_epoch": 41,
+  "best_val_em": 66.22,
+  "best_val_cer": 8.55,
+  "final_val_em": 65.95,
+  "params_m": 8.463
+}

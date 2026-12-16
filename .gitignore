@@ -7,3 +7,6 @@ archive_clean/labels/
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
+
+# Training checkpoints (nặng, chỉ dùng để resume); giữ lại thư mục deploy/ trong Git
+ocr/**/outputs/checkpoints/

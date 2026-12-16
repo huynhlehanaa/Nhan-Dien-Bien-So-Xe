@@ -1,0 +1,2 @@
+﻿Model,Strict EM (%),No-Space EM (%),CER (%),1-NED (%),2-Line EM (%),Params (M),Latency (ms),Params / Latency
+crnn_baseline,70.05,70.05,7.26,92.55,66.33,8.463,3.21,8.46M / 3.21ms

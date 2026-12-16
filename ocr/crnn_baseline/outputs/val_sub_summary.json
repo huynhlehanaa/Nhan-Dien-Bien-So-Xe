@@ -1,0 +1,359 @@
+{
+  "model_name": "crnn_baseline",
+  "device": "Tesla T4",
+  "group1_primary": {
+    "n": 746,
+    "strict_em": 68.36,
+    "nospace_em": 68.36,
+    "cer": 8.17,
+    "char_acc": 91.83,
+    "one_minus_ned": 91.72
+  },
+  "group2_diagnostics": {
+    "unique_plate_macro_em": 68.06,
+    "by_lines": {
+      "1_line": {
+        "n": 175,
+        "strict_em": 82.29,
+        "nospace_em": 82.29,
+        "cer": 4.44,
+        "char_acc": 95.56,
+        "one_minus_ned": 95.53
+      },
+      "2_line": {
+        "n": 571,
+        "strict_em": 64.1,
+        "nospace_em": 64.1,
+        "cer": 9.27,
+        "char_acc": 90.73,
+        "one_minus_ned": 90.55
+      }
+    },
+    "by_resolution": {
+      "h_lt_28": {
+        "n": 317,
+        "strict_em": 67.19,
+        "nospace_em": 67.19,
+        "cer": 8.64,
+        "char_acc": 91.36,
+        "one_minus_ned": 91.19
+      },
+      "h_ge_28": {
+        "n": 429,
+        "strict_em": 69.23,
+        "nospace_em": 69.23,
+        "cer": 7.84,
+        "char_acc": 92.16,
+        "one_minus_ned": 92.11
+      },
+      "px2_Q1_smallest": {
+        "n": 187,
+        "strict_em": 60.43,
+        "nospace_em": 60.43,
+        "cer": 11.08,
+        "char_acc": 88.92,
+        "one_minus_ned": 88.92
+      },
+      "px2_Q2": {
+        "n": 186,
+        "strict_em": 74.73,
+        "nospace_em": 74.73,
+        "cer": 6.04,
+        "char_acc": 93.96,
+        "one_minus_ned": 93.74
+      },
+      "px2_Q3": {
+        "n": 186,
+        "strict_em": 65.05,
+        "nospace_em": 65.05,
+        "cer": 7.45,
+        "char_acc": 92.55,
+        "one_minus_ned": 92.55
+      },
+      "px2_Q4_largest": {
+        "n": 187,
+        "strict_em": 73.26,
+        "nospace_em": 73.26,
+        "cer": 8.15,
+        "char_acc": 91.85,
+        "one_minus_ned": 91.68
+      }
+    },
+    "by_type": {
+      "car": {
+        "n": 69,
+        "strict_em": 76.81,
+        "nospace_em": 76.81,
+        "cer": 7.86,
+        "char_acc": 92.14,
+        "one_minus_ned": 91.81
+      },
+      "mb": {
+        "n": 70,
+        "strict_em": 88.57,
+        "nospace_em": 88.57,
+        "cer": 1.47,
+        "char_acc": 98.53,
+        "one_minus_ned": 98.48
+      },
+      "type1": {
+        "n": 118,
+        "strict_em": 67.8,
+        "nospace_em": 67.8,
+        "cer": 9.47,
+        "char_acc": 90.53,
+        "one_minus_ned": 90.67
+      },
+      "type2": {
+        "n": 117,
+        "strict_em": 44.44,
+        "nospace_em": 44.44,
+        "cer": 13.59,
+        "char_acc": 86.41,
+        "one_minus_ned": 86.42
+      },
+      "type3": {
+        "n": 96,
+        "strict_em": 76.04,
+        "nospace_em": 76.04,
+        "cer": 5.4,
+        "char_acc": 94.6,
+        "one_minus_ned": 94.58
+      },
+      "type4": {
+        "n": 104,
+        "strict_em": 74.04,
+        "nospace_em": 74.04,
+        "cer": 6.85,
+        "char_acc": 93.15,
+        "one_minus_ned": 93.26
+      },
+      "type5": {
+        "n": 51,
+        "strict_em": 49.02,
+        "nospace_em": 49.02,
+        "cer": 15.97,
+        "char_acc": 84.03,
+        "one_minus_ned": 84.35
+      },
+      "type6": {
+        "n": 10,
+        "strict_em": 40.0,
+        "nospace_em": 40.0,
+        "cer": 14.0,
+        "char_acc": 86.0,
+        "one_minus_ned": 86.0
+      },
+      "type7": {
+        "n": 111,
+        "strict_em": 75.68,
+        "nospace_em": 75.68,
+        "cer": 5.94,
+        "char_acc": 94.06,
+        "one_minus_ned": 94.1
+      }
+    },
+    "by_kind": {
+      "civil": {
+        "n": 687,
+        "strict_em": 70.6,
+        "nospace_em": 70.6,
+        "cer": 7.36,
+        "char_acc": 92.64,
+        "one_minus_ned": 92.63
+      },
+      "military": {
+        "n": 51,
+        "strict_em": 49.02,
+        "nospace_em": 49.02,
+        "cer": 15.97,
+        "char_acc": 84.03,
+        "one_minus_ned": 84.35
+      },
+      "old_moto": {
+        "n": 8,
+        "strict_em": 0.0,
+        "nospace_em": 0.0,
+        "cer": 46.03,
+        "char_acc": 53.97,
+        "one_minus_ned": 60.24
+      }
+    },
+    "rare_char_recall": [
+      {
+        "char": "R",
+        "gt_count": 9,
+        "errors": 5,
+        "recall_pct": 44.44
+      },
+      {
+        "char": "Y",
+        "gt_count": 3,
+        "errors": 1,
+        "recall_pct": 66.67
+      },
+      {
+        "char": "Z",
+        "gt_count": 4,
+        "errors": 1,
+        "recall_pct": 75.0
+      },
+      {
+        "char": "U",
+        "gt_count": 4,
+        "errors": 2,
+        "recall_pct": 50.0
+      },
+      {
+        "char": "X",
+        "gt_count": 8,
+        "errors": 2,
+        "recall_pct": 75.0
+      },
+      {
+        "char": "S",
+        "gt_count": 8,
+        "errors": 2,
+        "recall_pct": 75.0
+      },
+      {
+        "char": "Q",
+        "gt_count": 11,
+        "errors": 5,
+        "recall_pct": 54.55
+      },
+      {
+        "char": "N",
+        "gt_count": 14,
+        "errors": 6,
+        "recall_pct": 57.14
+      },
+      {
+        "char": "V",
+        "gt_count": 20,
+        "errors": 15,
+        "recall_pct": 25.0
+      }
+    ],
+    "top_confusions": [
+      {
+        "gt": "7",
+        "pred": "1",
+        "count": 14
+      },
+      {
+        "gt": "8",
+        "pred": "0",
+        "count": 12
+      },
+      {
+        "gt": "9",
+        "pred": "0",
+        "count": 11
+      },
+      {
+        "gt": "8",
+        "pred": "6",
+        "count": 11
+      },
+      {
+        "gt": "V",
+        "pred": "A",
+        "count": 10
+      },
+      {
+        "gt": "9",
+        "pred": "8",
+        "count": 10
+      },
+      {
+        "gt": "5",
+        "pred": "6",
+        "count": 10
+      },
+      {
+        "gt": "0",
+        "pred": "1",
+        "count": 9
+      },
+      {
+        "gt": "2",
+        "pred": "3",
+        "count": 9
+      },
+      {
+        "gt": "9",
+        "pred": "5",
+        "count": 9
+      },
+      {
+        "gt": "6",
+        "pred": "8",
+        "count": 9
+      },
+      {
+        "gt": "3",
+        "pred": "5",
+        "count": 9
+      },
+      {
+        "gt": "6",
+        "pred": "0",
+        "count": 8
+      },
+      {
+        "gt": "1",
+        "pred": "<DEL>",
+        "count": 8
+      },
+      {
+        "gt": "8",
+        "pred": "9",
+        "count": 8
+      },
+      {
+        "gt": "4",
+        "pred": "0",
+        "count": 7
+      },
+      {
+        "gt": "2",
+        "pred": "0",
+        "count": 7
+      },
+      {
+        "gt": "1",
+        "pred": "0",
+        "count": 7
+      },
+      {
+        "gt": "9",
+        "pred": "6",
+        "count": 6
+      },
+      {
+        "gt": "<INS>",
+        "pred": "0",
+        "count": 6
+      }
+    ]
+  },
+  "group3_efficiency": {
+    "params_m": 8.463,
+    "latency_ms_bs1": 3.708
+  },
+  "group4_e2e_note": "Sẵn sàng ghép sau Stage 1 Detector qua deploy model.",
+  "core_6_cols": {
+    "Model": "crnn_baseline",
+    "Strict EM (%)": 68.36,
+    "No-Space EM (%)": 68.36,
+    "CER (%)": 8.17,
+    "1-NED (%)": 91.72,
+    "2-Line EM (%)": 64.1,
+    "Params (M)": 8.463,
+    "Latency (ms)": 3.708,
+    "Params / Latency": "8.46M / 3.71ms"
+  },
+  "ctc_loss": 0.4852,
+  "split": "val_sub"
+}

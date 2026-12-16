@@ -12,9 +12,16 @@ Tạo lại bằng notebook `ocr/02_clean.ipynb` (đặt `WRITE_OUTPUT = True`).
 ## Số lượng
 | | Gốc | Sạch |
 |---|---|---|
-| train | 5.314 | 4.966 |
-| val | 1.329 | 1.302 |
+| train (`train_sub` / `val_sub`) | 5.314 | 4.966 (`4.220` / `746`) |
+| val (`test` đóng băng) | 1.329 | 1.302 |
 | **Tổng** | **6.643** | **6.268** |
+
+## Chia tập huấn luyện / dò siêu tham số / kiểm thử (`ocr/04_split_train_val.ipynb`)
+Để tránh tối ưu siêu tham số làm rò rỉ gián tiếp lên tập đánh giá cuối, tập `train` sạch (`4.966` ảnh) được chia tiếp bằng `StratifiedGroupKFold` (gom nhóm theo biển số `label`, phân tầng theo `type`), giữ nguyên `labels/train.txt` và `labels/val.txt` gốc:
+- `labels/train_sub.txt`: **4.220 ảnh** (84,98% của `train`, 3.936 biển số duy nhất) — dùng để huấn luyện mô hình; phủ 100% bộ ký tự của `train` (gồm cả `I`, `J`).
+- `labels/val_sub.txt`: **746 ảnh** (15,02% của `train`, 689 biển số duy nhất) — dùng để dò siêu tham số, early stopping và chọn checkpoint.
+- `labels/test.txt`: **1.302 ảnh** (bản sao nguyên vẹn của `labels/val.txt`, 1.185 biển số duy nhất) — **tập test đóng băng**, chỉ chấm điểm 1 lần cuối cùng để so sánh các mô hình OCR.
+- `reports/split_sub_summary.json`: thống kê chi tiết và kiểm tra `0` biển số trùng nhau giữa các tập.
 
 ## Đã xử lý gì
 | Vấn đề | Số ảnh | Cách xử lý |

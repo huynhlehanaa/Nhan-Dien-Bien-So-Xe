@@ -1,0 +1,74 @@
+{
+  "method": "StratifiedGroupKFold",
+  "random_state": 42,
+  "n_splits": 20,
+  "val_folds": [
+    0,
+    1,
+    2
+  ],
+  "group_by": "label",
+  "stratify_by": "type",
+  "min_unique_plates_for_val": 3,
+  "pinned_rare_chars": [
+    "I",
+    "J"
+  ],
+  "pinned_moves_to_train_sub": [],
+  "counts": {
+    "train_sub": 4220,
+    "val_sub": 746,
+    "test": 1302
+  },
+  "unique_plates": {
+    "train_sub": 3936,
+    "val_sub": 689,
+    "test": 1185
+  },
+  "two_line_ratio": {
+    "train_sub": 0.7543,
+    "val_sub": 0.7654,
+    "test": 0.7504
+  },
+  "by_type": {
+    "train_sub": {
+      "car": 387,
+      "mb": 403,
+      "type1": 669,
+      "type2": 658,
+      "type3": 543,
+      "type4": 594,
+      "type5": 289,
+      "type6": 54,
+      "type7": 623
+    },
+    "val_sub": {
+      "car": 69,
+      "mb": 70,
+      "type1": 118,
+      "type2": 117,
+      "type3": 96,
+      "type4": 104,
+      "type5": 51,
+      "type6": 10,
+      "type7": 111
+    },
+    "test": {
+      "car": 106,
+      "mb": 126,
+      "type1": 188,
+      "type2": 195,
+      "type3": 161,
+      "type4": 219,
+      "type5": 112,
+      "type6": 15,
+      "type7": 180
+    }
+  },
+  "shared_plates_check": {
+    "train_sub & val_sub": 0,
+    "train_sub & test": 0,
+    "val_sub & test": 0
+  },
+  "train_sub_covers_full_train_charset": true
+}

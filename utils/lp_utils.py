@@ -68,10 +68,10 @@ def norm_label(s):
     return " ".join(unicodedata.normalize("NFC", s).split())
 
 
-def load_labels(root):
-    """Đọc labels của 1 dataset. Trả về DataFrame: path, split, label_raw, label, id, type."""
+def load_labels(root, splits=("train", "val")):
+    """Đọc labels của 1 dataset. Trả về DataFrame: path, split, line, label_raw, label, id, type."""
     rows = []
-    for split in ("train", "val"):
+    for split in splits:
         f = Path(root) / "labels" / f"{split}.txt"
         with open(f, encoding="utf-8-sig") as fh:
             for ln, line in enumerate(fh, 1):
