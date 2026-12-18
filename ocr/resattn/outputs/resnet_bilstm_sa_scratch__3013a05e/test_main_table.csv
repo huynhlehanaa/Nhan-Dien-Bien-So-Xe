@@ -1,0 +1,2 @@
+﻿,Strict EM (%),No-Space EM (%),CER (%),1-NED (%),2-Line EM (%),Params (M),Latency (ms)
+resnet_bilstm_sa_scratch ◀ mô hình chính,71.79 ± 0.40,71.79 ± 0.40,6.66 ± 0.25,93.19 ± 0.26,67.76 ± 0.52,9.009,5.54 ± 0.17

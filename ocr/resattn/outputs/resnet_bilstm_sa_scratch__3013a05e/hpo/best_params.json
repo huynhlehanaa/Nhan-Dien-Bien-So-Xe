@@ -1,0 +1,18 @@
+{
+  "params": {
+    "training.lr": 0.001171010254977394,
+    "training.weight_decay": 8.316122223841345e-05,
+    "training.batch_size": 16,
+    "training.warmup_epochs": 5,
+    "model.dropout": 0.19382077805332382
+  },
+  "value": 70.63588196651456,
+  "trial": 26,
+  "best_epoch": 45,
+  "cer": 7.549668874172186,
+  "nospace_em": 70.64343163538874,
+  "one_minus_ned": 92.34075724692346,
+  "strict_em": 70.64343163538874,
+  "n_complete": 9,
+  "n_pruned": 21
+}

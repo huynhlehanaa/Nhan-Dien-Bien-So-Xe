@@ -1,0 +1,3 @@
+﻿mô hình,,tham số (M),số seed,Strict EM (%),No-Space EM (%),CER (%),1-NED (%)
+resnet_bilstm_sa_scratch,◀ mô hình chính,9.01,3,72.48 ± 0.41,72.48 ± 0.41,7.15 ± 0.10,92.73 ± 0.10
+Mô hình 1 · CRNN (tham chiếu),,8.46,1,68.36,68.36,8.17,91.72

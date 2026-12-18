@@ -1,0 +1,13 @@
+{
+  "main_config": "resnet_bilstm_sa.yaml",
+  "main_experiment": "resnet_bilstm_sa_scratch",
+  "commit": "f1d022c",
+  "val_mean": {
+    "resnet_bilstm_sa_scratch": {
+      "strict_em": 72.47542448614836,
+      "nospace_em": 72.47542448614836,
+      "cer": 7.147412312975227,
+      "one_minus_ned": 92.73072548541717
+    }
+  }
+}

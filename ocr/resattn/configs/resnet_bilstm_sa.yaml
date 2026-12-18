@@ -1,0 +1,102 @@
+# ==============================================================================
+# MÔ HÌNH 2 — ResNet + BiLSTM + Self-attention + CTC, PyTorch thuần, train từ đầu (pretrained = False)
+# SO SÁNH CÔNG BẰNG VỚI MÔ HÌNH 1 (CRNN baseline, ocr/crnn_baseline/)
+#   Giống hệt Mô hình 1 (import chung mã ocr/crnn_baseline/dataset.py, xem src/preprocess.py):
+#     tiền xử lý (cắt ghép biển 2 dòng, 48×192) · tăng cường · lấy mẫu lại ký tự hiếm · 120 epoch
+#   Khác Mô hình 1: kiến trúc (khối residual thay CNN thường) và siêu tham số dò riêng bằng HPO.
+#   Cấu hình nền chọn ở notebook 01 (khảo sát cấu hình): không EMA, khởi tạo LSTM/Linear như Mô hình 1,
+#   không zero-init nhánh residual. Attention chọn ở notebook 02 (khảo sát attention): 1 lớp self-attention sau BiLSTM.
+# Thống nhất với nhóm: split (lp_ocr_dataset_vi_clean/labels) và 6 KPI đánh giá.
+# ==============================================================================
+experiment:
+  name: resnet_bilstm_sa_scratch
+  description: "ResNet (skip connection) + BiLSTM 2 tầng + 1 lớp self-attention + CTC, PyTorch thuần, pretrained=False; dữ liệu xử lý giống hệt Mô hình 1"
+
+model:
+  name: resattn
+  pretrained: false
+  residual: true
+  attention: none            # none | se | cbam  (attention trong khối residual, khảo sát ở notebook 02)
+  sequence: bilstm           # bilstm | bigru | transformer
+  hidden: 256
+  seq_layers: 2
+  seq_self_attn: 1           # số lớp self-attention (4 đầu, residual + LayerNorm) sau BiLSTM (notebook 02)
+  widths: [64, 128, 256, 256]
+  depths: [1, 2, 2, 2]
+  stem: 32
+  dropout: 0.1
+  seq_init: xavier_orthogonal  # LSTM/Linear khởi tạo như Mô hình 1, thay cho mặc định PyTorch (notebook 01)
+  zero_init_residual: false    # không zero-init BN cuối nhánh residual (notebook 01)
+
+# 1. Dữ liệu & cách chia — THEO NHÓM, nằm sẵn trong dataset (lp_ocr_dataset_vi_clean/labels/)
+#    train gốc (4,966) ──StratifiedGroupKFold──► train_sub.txt (4,220) : huấn luyện
+#                        (nhóm = biển số,         val_sub.txt   (  746) : dò siêu tham số, chọn best.pt
+#                         phân tầng = type)
+#    val gốc (1,302)  ─────────────────────────► test.txt      (1,302) : ĐÓNG BĂNG, chỉ chấm 1 lần cuối
+#    0 biển số chung giữa 3 tập (verify_split kiểm tra trước mỗi lần train)
+#    2-Line EM: biển 2 dòng = tỉ lệ khung w/h < 2.2 (lấy từ mã Mô hình 1, giống hệt cách nhóm chấm)
+#    Số dòng gán tay (chỉ dùng phân tích lỗi): ocr/resattn/annotations/{test,val_sub}_lines.csv
+data:
+  charset: " 0123456789ABCDEFGHIJKLMNPQRSTUVXYZĐ"   # 36 ký tự (có khoảng trắng); lớp 0 = CTC blank
+
+# 2. Tiền xử lý — GIỐNG HỆT MÔ HÌNH 1 (preprocess_plate): giá trị bằng ocr/crnn_baseline/config.py
+#    Biển có w/h < 2.2 → cắt nửa trên / nửa dưới (chồng lấn 5%) → ghép ngang thành 1 dải → resize 48×192,
+#    chuẩn hoá [-1, 1]. Backbone gộp chiều cao còn 1 hàng → chuỗi T = 192/4 = 48 bước cho CTC (như CRNN).
+input:
+  height: 48
+  width: 192
+  channels: 3
+  two_line_aspect_th: 2.2
+  two_line_overlap: 0.05
+
+# 3. Tăng cường dữ liệu — GIỐNG HỆT MÔ HÌNH 1 (augment_plate), chỉ khi train, áp dụng trên ảnh gốc trước khi cắt ghép:
+#    xoay ±4° (p 0.55) · thu nhỏ-phóng lại 0.45–0.85 (p 0.45) hoặc mờ Gaussian (p 0.25) · nén JPEG q 40–85 (p 0.25)
+#    · sáng/tương phản (p 0.65) · nhiễu Gaussian (p 0.30). Cố định, không dò bằng HPO.
+augment:
+  enabled: true
+
+# 4. Huấn luyện — train trên train_sub, chọn best.pt trên val_sub.
+#    lr, weight_decay, batch_size, warmup_epochs, dropout là GIÁ TRỊ MẶC ĐỊNH: dò lại bằng HPO (mục 5)
+training:
+  seeds: [42, 123, 2026]            # 3 seed → báo cáo mean ± std
+  epochs: 120                       # = Mô hình 1
+  batch_size: 64
+  optimizer: adamw
+  lr: 0.001
+  weight_decay: 0.0001
+  warmup_epochs: 5
+  lr_min_ratio: 0.01                # cosine về lr × 0.01
+  grad_clip_norm: 5.0
+  amp: true
+  ema: false                        # như Mô hình 1; EMA được khảo sát ở notebook 01
+  ema_decay: 0.999                  # (chỉ dùng khi ema: true)
+  ema_warmup_ratio: 0.05
+  rare_sampler: true                # lấy mẫu lại ảnh có ký tự hiếm — GIỐNG HỆT MÔ HÌNH 1 (build_rare_char_sampler)
+  rare_sampler_max_weight: 4.0      # trọng số = (trung vị tần suất ký tự / tần suất ký tự hiếm nhất)^0.35, chặn ở 4
+  workers: 4
+  select_metric: strict_em          # chọn best.pt theo Strict EM trên val_sub (hoà → CER thấp hơn)
+
+# 5. Dò siêu tham số (HPO) — chỉ các siêu tham số huấn luyện/mô hình; dữ liệu đã cố định theo Mô hình 1
+#    Mỗi lần thử: huấn luyện trên train_sub, chấm val_sub (KHÔNG bao giờ dùng test).
+hpo:
+  n_trials: 30
+  epochs_per_trial: 50              # mỗi lần thử train ngắn hơn bản cuối (120 epoch)
+  seed: 42                          # seed huấn luyện mỗi lần thử + seed của bộ lấy mẫu TPE
+  sampler: tpe                      # Optuna TPE (Bayesian), n_startup_trials lấy ngẫu nhiên trước
+  n_startup_trials: 8
+  pruner:                           # cắt sớm lần thử kém hơn trung vị các lần trước ở cùng epoch
+    n_startup_trials: 6
+    n_warmup_epochs: 35             # CTC thường đứng yên ở các epoch đầu → chỉ cắt sớm sau epoch 35
+  objective: strict_em              # tối đa Strict EM tốt nhất trên val_sub (hoà → CER thấp hơn)
+  space:
+    training.lr:            {type: float, low: 0.0003, high: 0.003, log: true}
+    training.weight_decay:  {type: float, low: 0.00001, high: 0.01, log: true}
+    training.batch_size:    {type: categorical, choices: [16, 32, 64]}
+    training.warmup_epochs: {type: categorical, choices: [3, 5, 8]}
+    model.dropout:          {type: float, low: 0.0, high: 0.3}
+
+# 6. Đánh giá — 6 KPI theo thống nhất của nhóm (src/metrics.py), chấm trên test 1 lần cuối
+evaluation:
+  latency:                          # batch 1, đo forward + giải mã greedy CTC, đơn vị ms/ảnh
+    warmup: 50
+    iters: 300

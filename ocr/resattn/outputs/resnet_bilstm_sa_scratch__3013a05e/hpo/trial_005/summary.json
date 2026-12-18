@@ -1,0 +1,21 @@
+{
+  "experiment": "resnet_bilstm_sa_scratch",
+  "seed": 42,
+  "params_m": 9.008709,
+  "epochs": 50,
+  "best_epoch": 49,
+  "best": {
+    "n": 746,
+    "strict_em": 59.919571045576404,
+    "nospace_em": 59.919571045576404,
+    "cer": 12.46504782928624,
+    "one_minus_ned": 87.34588319038721,
+    "n_1line": 175,
+    "one_line_em": 71.42857142857143,
+    "n_2line": 571,
+    "two_line_em": 56.3922942206655,
+    "epoch": 49
+  },
+  "split_sha256": "779e6d7318d0b6c0cc14232143b2dde4f12fe253b0176d6dac5e9615ecf472b5",
+  "device": "cuda"
+}

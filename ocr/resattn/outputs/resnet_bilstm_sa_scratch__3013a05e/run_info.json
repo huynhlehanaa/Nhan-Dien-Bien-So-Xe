@@ -1,0 +1,148 @@
+{
+  "experiment": "resnet_bilstm_sa_scratch",
+  "commit": "f1d022c",
+  "best_hparams": {
+    "params": {
+      "training.lr": 0.001171010254977394,
+      "training.weight_decay": 8.316122223841345e-05,
+      "training.batch_size": 16,
+      "training.warmup_epochs": 5,
+      "model.dropout": 0.19382077805332382
+    },
+    "value": 70.63588196651456,
+    "trial": 26,
+    "best_epoch": 45,
+    "cer": 7.549668874172186,
+    "nospace_em": 70.64343163538874,
+    "one_minus_ned": 92.34075724692346,
+    "strict_em": 70.64343163538874,
+    "n_complete": 9,
+    "n_pruned": 21
+  },
+  "final_config": {
+    "experiment": {
+      "name": "resnet_bilstm_sa_scratch",
+      "description": "ResNet (skip connection) + BiLSTM 2 tầng + 1 lớp self-attention + CTC, PyTorch thuần, pretrained=False; dữ liệu xử lý giống hệt Mô hình 1"
+    },
+    "model": {
+      "name": "resattn",
+      "pretrained": false,
+      "residual": true,
+      "attention": "none",
+      "sequence": "bilstm",
+      "hidden": 256,
+      "seq_layers": 2,
+      "seq_self_attn": 1,
+      "widths": [
+        64,
+        128,
+        256,
+        256
+      ],
+      "depths": [
+        1,
+        2,
+        2,
+        2
+      ],
+      "stem": 32,
+      "dropout": 0.19382077805332382,
+      "seq_init": "xavier_orthogonal",
+      "zero_init_residual": false
+    },
+    "data": {
+      "charset": " 0123456789ABCDEFGHIJKLMNPQRSTUVXYZĐ"
+    },
+    "input": {
+      "height": 48,
+      "width": 192,
+      "channels": 3,
+      "two_line_aspect_th": 2.2,
+      "two_line_overlap": 0.05
+    },
+    "augment": {
+      "enabled": true
+    },
+    "training": {
+      "seeds": [
+        42,
+        123,
+        2026
+      ],
+      "epochs": 120,
+      "batch_size": 16,
+      "optimizer": "adamw",
+      "lr": 0.001171010254977394,
+      "weight_decay": 8.316122223841345e-05,
+      "warmup_epochs": 5,
+      "lr_min_ratio": 0.01,
+      "grad_clip_norm": 5.0,
+      "amp": true,
+      "ema": false,
+      "ema_decay": 0.999,
+      "ema_warmup_ratio": 0.05,
+      "rare_sampler": true,
+      "rare_sampler_max_weight": 4.0,
+      "workers": 4,
+      "select_metric": "strict_em"
+    },
+    "hpo": {
+      "n_trials": 30,
+      "epochs_per_trial": 50,
+      "seed": 42,
+      "sampler": "tpe",
+      "n_startup_trials": 8,
+      "pruner": {
+        "n_startup_trials": 6,
+        "n_warmup_epochs": 35
+      },
+      "objective": "strict_em",
+      "space": {
+        "training.lr": {
+          "type": "float",
+          "low": 0.0003,
+          "high": 0.003,
+          "log": true
+        },
+        "training.weight_decay": {
+          "type": "float",
+          "low": 1e-05,
+          "high": 0.01,
+          "log": true
+        },
+        "training.batch_size": {
+          "type": "categorical",
+          "choices": [
+            16,
+            32,
+            64
+          ]
+        },
+        "training.warmup_epochs": {
+          "type": "categorical",
+          "choices": [
+            3,
+            5,
+            8
+          ]
+        },
+        "model.dropout": {
+          "type": "float",
+          "low": 0.0,
+          "high": 0.3
+        }
+      }
+    },
+    "evaluation": {
+      "latency": {
+        "warmup": 50,
+        "iters": 300
+      }
+    }
+  },
+  "seeds": [
+    42,
+    123,
+    2026
+  ]
+}

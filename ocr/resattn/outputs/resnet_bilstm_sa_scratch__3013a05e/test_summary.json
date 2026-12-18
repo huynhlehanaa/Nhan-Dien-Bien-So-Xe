@@ -1,0 +1,36 @@
+{
+  "experiment": "resnet_bilstm_sa_scratch",
+  "commit": "f1d022c",
+  "split_sha256": "779e6d7318d0b6c0cc14232143b2dde4f12fe253b0176d6dac5e9615ecf472b5",
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "is_main": true,
+  "best_hparams": {
+    "training.lr": 0.001171010254977394,
+    "training.weight_decay": 8.316122223841345e-05,
+    "training.batch_size": 16,
+    "training.warmup_epochs": 5,
+    "model.dropout": 0.19382077805332382
+  },
+  "test_mean": {
+    "strict_em": 71.78699436763952,
+    "nospace_em": 71.78699436763952,
+    "cer": 6.659339420583925,
+    "one_minus_ned": 93.18899901657198,
+    "two_line_em": 67.75844421699078,
+    "params_m": 9.008709,
+    "latency_ms": 5.539442666607404
+  },
+  "test_std": {
+    "strict_em": 0.40317500634981207,
+    "nospace_em": 0.40317500634981207,
+    "cer": 0.2532907639344079,
+    "one_minus_ned": 0.2561944427390251,
+    "two_line_em": 0.5219057844004955,
+    "params_m": 0.0,
+    "latency_ms": 0.1749896478589486
+  }
+}
